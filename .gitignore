@@ -1,0 +1,43 @@
+# Environment
+.env
+.env.local
+
+# Node
+node_modules/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Evaluation outputs
+eval/evaluation-report.json
+eval/evaluation-report.md
+
+# Node
+node_modules/
+
+# Evaluation outputs
+eval/evaluation-*.json
+eval/evaluation-report.md
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
