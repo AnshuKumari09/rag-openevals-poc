@@ -31,7 +31,7 @@ node_modules/
 # Evaluation outputs
 eval/evaluation-*.json
 eval/evaluation-report.md
-
+eval/results.json
 # Logs
 *.log
 
